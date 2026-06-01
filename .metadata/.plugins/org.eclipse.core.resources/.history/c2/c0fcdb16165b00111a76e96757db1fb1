@@ -1,0 +1,26 @@
+package com.practice.if_else;
+
+import java.util.Scanner;
+
+public class MultipleOf {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the number: ");
+		int num = sc.nextInt();
+		
+		MultipleOf5(num);
+		sc.close();
+	}
+	
+	
+	public static void MultipleOf5(int num) {
+		if(num%5==0) {
+			 System.out.println("Divisible by 5");
+		} else {
+			System.out.println("Not divisible");
+		}
+	}
+
+}
